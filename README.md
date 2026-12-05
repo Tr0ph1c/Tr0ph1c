@@ -3,7 +3,6 @@
 
 ## ℹ About:
 <p align="left">
-🌍 Currently in Cairo, Egypt.<br>
 🎓 Computer science graduate from Helwan University.<br>
 🎯 Comptitive gamer.<br>
 🎮 Somewhat active game developer. <a href="https://gamejolt.com/@DatDude767/games" target="_blank">GameJolt</a> <!-- <a href="https://datdude767.itch.io/">Itch.io</a> --> <br>
